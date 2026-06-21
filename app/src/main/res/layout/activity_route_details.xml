@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F8F9FA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Detalji Putovanja"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="24dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvDetailsMesta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Novi Sad ➔ Beograd"
+                android:textSize="20sp"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#DDDDDD"
+                android:layout_margin="16dp"
+                android:layout_marginVertical="12dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailsPolazak"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vreme polaska: 15:30"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailsDolazak"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vreme dolaska: 17:00"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailsSlobodnaMesta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dostupno mesta: 12"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailsCena"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cena: 900.00 RSD"
+                android:textSize="18sp"
+                android:textColor="@color/design_default_color_primary"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/btnBookTicket"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rezerviši / Kupi Kartu"
+        android:padding="16dp"
+        android:textSize="16sp"
+        android:textAllCaps="false"/>
+
+</LinearLayout>

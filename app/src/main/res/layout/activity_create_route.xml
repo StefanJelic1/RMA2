@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dodaj Novu Relaciju"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/etAdminPolazak"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mesto polaska"
+            android:inputType="text"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp"/>
+
+        <EditText
+            android:id="@+id/etAdminDolaska"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mesto dolaska"
+            android:inputType="text"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp"/>
+
+        <EditText
+            android:id="@+id/etAdminVremePolaska"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Vreme polaska (npr. 12:00)"
+            android:inputType="text"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp"/>
+
+        <EditText
+            android:id="@+id/etAdminVremeDolaska"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Vreme dolaska (npr. 14:30)"
+            android:inputType="text"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp"/>
+
+        <EditText
+            android:id="@+id/etAdminCena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cena karte (RSD)"
+            android:inputType="numberDecimal"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="12dp"
+            android:elevation="1dp"/>
+
+        <EditText
+            android:id="@+id/etAdminSlobodnaMesta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ukupan broj mesta u autobusu"
+            android:inputType="number"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="24dp"
+            android:elevation="1dp"/>
+
+        <Button
+            android:id="@+id/btnAdminCreate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kreiraj Relaciju"
+            android:padding="14dp"
+            android:textSize="16sp"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+</ScrollView>
